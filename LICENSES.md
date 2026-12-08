@@ -22,7 +22,7 @@ Diese Datei ist die Entwicklerfassung mit Einordnung. Was der Anwendung beiliegt
 <!-- drittlizenzen-erzeugen:npm:anfang -->
 ## npm-Pakete (Oberfläche und Begleitserver)
 
-Erzeugt mit `node skripte/drittlizenzen-erzeugen.mjs` aus dem installierten Abhängigkeitsbaum (`pnpm licenses list --prod`, 169 Paketversionen) – nur Production-Abhängigkeiten, die in der ausgelieferten Anwendung enthalten sind, keine reinen Build-/Testwerkzeuge. Die Urheber stammen aus den LICENSE-Dateien der Pakete, ersatzweise aus deren `package.json`; die Volltexte stehen einmal je Lizenz im Anhang.
+Erzeugt mit `node skripte/drittlizenzen-erzeugen.mjs` aus dem installierten Abhängigkeitsbaum (`pnpm licenses list --prod`, 170 Paketversionen) – nur Production-Abhängigkeiten, die in der ausgelieferten Anwendung enthalten sind, keine reinen Build-/Testwerkzeuge. Die Urheber stammen aus den LICENSE-Dateien der Pakete, ersatzweise aus deren `package.json`; die Volltexte stehen einmal je Lizenz im Anhang.
 
 ### MIT  (130 Pakete)
 
@@ -38,8 +38,8 @@ Erlaubt kommerzielle Nutzung, Modifikation und Weitergabe. Bedingung: Copyright-
 - **@fastify/forwarded** 3.0.2 — https://github.com/fastify/forwarded — Copyright (c) 2014-2017 Douglas Christopher Wilson; Copyright (c) 2021-present The Fastify team <https://github.com/fastify/fastify#team>
 - **@fastify/merge-json-schemas** 0.2.1 — https://github.com/fastify/merge-json-schemas — Copyright (c) 2024 Fastify
 - **@fastify/proxy-addr** 5.1.0 — https://github.com/fastify/proxy-addr — Copyright (c) 2014-2016 Douglas Christopher Wilson; Copyright (c) 2021-present The Fastify team
-- **@fastify/send** 4.1.1 — https://github.com/fastify/send — Copyright (c) 2012 TJ Holowaychuk; Copyright (c) 2014-2022 Douglas Christopher Wilson; Copyright (c) 2023-present The Fastify team <https://github.com/fastify/fastify#team>
-- **@fastify/static** 10.1.3 — https://github.com/fastify/fastify-static — Copyright (c) 2017-present The Fastify team <https://github.com/fastify/fastify#team>
+- **@fastify/send** 4.2.1 — https://github.com/fastify/send — Copyright (c) 2012 TJ Holowaychuk; Copyright (c) 2014-2022 Douglas Christopher Wilson; Copyright (c) 2023-present The Fastify team <https://github.com/fastify/fastify#team>
+- **@fastify/static** 10.1.12 — https://github.com/fastify/fastify-static — Copyright (c) 2017-present The Fastify team <https://github.com/fastify/fastify#team>
 - **@lukeed/ms** 2.0.2 — https://github.com/lukeed/ms — Copyright (c) Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
 - **@pinojs/redact** 0.4.0 — https://github.com/pinojs/redact — Copyright (c) 2025 pinojs contributors
 - **@types/node** 14.18.63 — https://github.com/DefinitelyTyped/DefinitelyTyped — Copyright (c) Microsoft Corporation.
@@ -56,12 +56,12 @@ Erlaubt kommerzielle Nutzung, Modifikation und Weitergabe. Bedingung: Copyright-
 - **base64-js** 1.5.1 — https://github.com/beatgammit/base64-js — Copyright (c) 2014 Jameson Little
 - **bl** 4.1.0 — https://github.com/rvagg/bl — Copyright (c) 2013-2019 bl contributors
 - **bluebird** 3.4.7 — https://github.com/petkaantonov/bluebird — Copyright (c) 2013-2015 Petka Antonov
-- **brace-expansion** 1.1.18, 2.1.4, 5.0.9 — https://github.com/juliangruber/brace-expansion — Copyright (c) 2013 Julian Gruber <julian@juliangruber.com>; Copyright Julian Gruber <julian@juliangruber.com>
+- **brace-expansion** 1.1.22, 2.1.8, 5.0.13 — https://github.com/juliangruber/brace-expansion — Copyright (c) 2013 Julian Gruber <julian@juliangruber.com>; Copyright Julian Gruber <julian@juliangruber.com>
 - **buffer** 5.7.1 — https://github.com/feross/buffer — Copyright (c) Feross Aboukhadijeh, and other contributors.
 - **buffer-crc32** 0.2.13 — https://github.com/brianloveswords/buffer-crc32 — Copyright (c) 2013 Brian J. Brennan
 - **compress-commons** 4.1.2 — https://github.com/archiverjs/node-compress-commons — Copyright (c) 2014 Chris Talkington, contributors.
 - **concat-map** 0.0.1 — https://github.com/substack/node-concat-map — Urheber laut package.json: James Halliday
-- **content-disposition** 2.0.1 — https://github.com/jshttp/content-disposition — Copyright (c) 2014-2017 Douglas Christopher Wilson
+- **content-disposition** 3.1.0 — https://github.com/jshttp/content-disposition — Copyright (c) 2014-2017 Douglas Christopher Wilson
 - **cookie** 1.1.1 — https://github.com/jshttp/cookie — Copyright (c) 2012-2014 Roman Shtylman <shtylman@gmail.com>; Copyright (c) 2015 Douglas Christopher Wilson <doug@somethingdoug.com>
 - **core-util-is** 1.0.3 — https://github.com/isaacs/core-util-is — Copyright Node.js contributors. All rights reserved.
 - **crc32-stream** 4.0.3 — https://github.com/archiverjs/node-crc32-stream — Copyright (c) 2014 Chris Talkington, contributors.
@@ -78,10 +78,10 @@ Erlaubt kommerzielle Nutzung, Modifikation und Weitergabe. Bedingung: Copyright-
 - **fast-json-stringify** 7.0.1 — https://github.com/fastify/fast-json-stringify — Copyright (c) 2016-present Matteo Collina; Copyright (c) 2016-present The Fastify team <https://github.com/fastify/fastify#team>
 - **fast-png** 6.4.0 — https://github.com/image-js/fast-png — Copyright (c) 2015 Michaël Zasso
 - **fast-querystring** 1.1.2 — https://github.com/anonrig/fast-querystring — Copyright (c) 2022 Yagiz Nizipli
-- **fastify** 5.12.1 — https://github.com/fastify/fastify — Copyright (c) 2016-present The Fastify team <https://github.com/fastify/fastify#team>
+- **fastify** 5.12.8 — https://github.com/fastify/fastify — Copyright (c) 2016-present The Fastify team <https://github.com/fastify/fastify#team>
 - **fastify-plugin** 6.0.0 — https://github.com/fastify/fastify-plugin — Copyright (c) 2017-present The Fastify team <https://github.com/fastify/fastify#team>
 - **fflate** 0.8.3 — https://github.com/101arrowz/fflate — Copyright (c) 2026 Arjun Barrett
-- **find-my-way** 9.9.0 — https://github.com/delvedor/find-my-way — Copyright (c) 2017-2019 Tomas Della Vedova
+- **find-my-way** 9.10.2 — https://github.com/delvedor/find-my-way — Copyright (c) 2017-2019 Tomas Della Vedova
 - **fs-constants** 1.0.0 — https://github.com/mafintosh/fs-constants — Copyright (c) 2018 Mathias Buus
 - **http-errors** 2.0.1 — https://github.com/jshttp/http-errors — Copyright (c) 2014 Jonathan Ong me@jongleberry.com; Copyright (c) 2016 Douglas Christopher Wilson doug@somethingdoug.com
 - **immediate** 3.0.6 — https://github.com/calvinmetcalf/immediate — Copyright (c) 2012 Barnesandnoble.com, llc, Donavon West, Domenic Denicola, Brian Cavalier
@@ -144,10 +144,10 @@ Erlaubt kommerzielle Nutzung, Modifikation und Weitergabe. Bedingung: Copyright-
 - **toidentifier** 1.0.1 — https://github.com/component/toidentifier — Copyright (c) 2016 Douglas Christopher Wilson <doug@somethingdoug.com>
 - **unzipper** 0.11.6 — https://github.com/ZJONSSON/node-unzipper — Copyright (c) 2012 - 2013 Near Infinity Corporation
 - **util-deprecate** 1.0.2 — https://github.com/TooTallNate/util-deprecate — Copyright (c) 2014 Nathan Rajlich <nathan@tootallnate.net>
-- **uuid** 8.3.2 — https://github.com/uuidjs/uuid — Copyright (c) 2010-2020 Robert Kieffer and other contributors
+- **uuid** 11.1.1 — https://github.com/uuidjs/uuid — Copyright (c) 2010-2020 Robert Kieffer and other contributors
 - **xmlchars** 2.2.0 — https://github.com/lddubeau/xmlchars — Copyright Louis-Dominique Dubeau and contributors to xmlchars
 - **zip-stream** 4.1.1 — https://github.com/archiverjs/node-zip-stream — Copyright (c) 2014 Chris Talkington, contributors.
-- **zod** 4.5.4 — https://github.com/colinhacks/zod — Copyright (c) 2025 Colin McDonnell
+- **zod** 4.6.7 — https://github.com/colinhacks/zod — Copyright (c) 2025 Colin McDonnell
 - **zustand** 5.0.15 — https://github.com/pmndrs/zustand — Copyright (c) 2019 Paul Henschel
 
 ### ISC  (17 Pakete)
@@ -171,25 +171,26 @@ Funktional gleichwertig zu MIT, ohne Copyleft-Pflichten.
 - **split2** 4.2.0 — https://github.com/mcollina/split2 — Copyright (c) 2014-2018, Matteo Collina <hello@matteocollina.com>
 - **wrappy** 1.0.2 — https://github.com/npm/wrappy — Copyright (c) Isaac Z. Schlueter and Contributors
 
+### BlueOak-1.0.0  (6 Pakete)
+
+Moderne, bewusst einfach gehaltene permissive Lizenz (Nachfolgeprojekt von Isaac Z. Schlueter/npm-Ökosystem), inhaltlich mit MIT/ISC vergleichbar.
+
+- **@isaacs/nonrecursive-glob-match** 1.1.0 — https://www.npmjs.com/package/@isaacs/nonrecursive-glob-match — copyright in it.
+- **glob** 14.0.6 — https://github.com/isaacs/node-glob — copyright in it.
+- **lru-cache** 11.5.2 — ssh://git@github.com/isaacs/node-lru-cache — copyright in it.
+- **minimatch** 11.0.10 — ssh://git@github.com/isaacs/minimatch — copyright in it.
+- **minipass** 7.1.3 — https://github.com/isaacs/minipass — copyright in it.
+- **path-scurry** 3.0.0 — https://github.com/isaacs/path-scurry — copyright in it.
+
 ### BSD-3-Clause  (6 Pakete)
 
 Permissiv wie MIT, zusätzlich ein Verbot, den Namen der Urheber ohne Erlaubnis zu Werbezwecken zu nutzen. Bei Weitergabe als Binärdatei gehören Copyright-Hinweis und Lizenztext in die Begleitunterlagen (siehe Anhang).
 
 - **duplexer2** 0.1.4 — https://github.com/deoxxa/duplexer2 — Copyright (c) 2013, Deoxxa Development
-- **fast-uri** 3.1.6, 4.1.3 — https://github.com/fastify/fast-uri — Copyright (c) 2011-2021, Gary Court until https://github.com/garycourt/uri-js/commit/a1acf730b4bba3f1097c9f52e7d9d3aba8cdcaae; Copyright (c) 2021-present The Fastify team <https://github.com/fastify/fastify#team>
+- **fast-uri** 3.1.9, 4.2.3 — https://github.com/fastify/fast-uri — Copyright (c) 2011-2021, Gary Court until https://github.com/garycourt/uri-js/commit/a1acf730b4bba3f1097c9f52e7d9d3aba8cdcaae; Copyright (c) 2021-present The Fastify team <https://github.com/fastify/fastify#team>
 - **ieee754** 1.2.1 — https://github.com/feross/ieee754 — Copyright 2008 Fair Oaks Labs, Inc.
 - **light-my-request** 6.6.0 — https://github.com/fastify/light-my-request — Copyright (c) 2017 The Fastify Team; Copyright (c) 2012-2017, Project contributors; Copyright (c) 2012-2014, Walmart
 - **secure-json-parse** 4.1.0 — https://github.com/fastify/secure-json-parse — Copyright (c) 2019, Sideway Inc, and project contributors; Copyright (c) 2019-present The Fastify team
-
-### BlueOak-1.0.0  (5 Pakete)
-
-Moderne, bewusst einfach gehaltene permissive Lizenz (Nachfolgeprojekt von Isaac Z. Schlueter/npm-Ökosystem), inhaltlich mit MIT/ISC vergleichbar.
-
-- **glob** 13.0.6 — https://github.com/isaacs/node-glob — copyright in it.
-- **lru-cache** 11.5.2 — ssh://git@github.com/isaacs/node-lru-cache — copyright in it.
-- **minimatch** 10.2.6 — https://github.com/isaacs/minimatch — copyright in it.
-- **minipass** 7.1.3 — https://github.com/isaacs/minipass — copyright in it.
-- **path-scurry** 2.0.2 — https://github.com/isaacs/path-scurry — copyright in it.
 
 ### Apache-2.0  (3 Pakete)
 
@@ -286,7 +287,7 @@ Doppellizenziert, im Rust-Ökosystem üblich – wir nutzen die Crates unter MIT
 - **chrono** 0.4.45 — https://github.com/chronotope/chrono — Copyright (c) 2014, Kang Seonghoon.
 - **concurrent-queue** 2.5.0 — https://github.com/smol-rs/concurrent-queue — Urheber laut Cargo.toml: Stjepan Glavina, Taiki Endo, John Nunley
 - **const-oid** 0.9.6 — https://github.com/RustCrypto/formats/tree/master/const-oid — Copyright (c) 2020-2022 The RustCrypto Project Developers
-- **cookie** 0.18.2 — https://github.com/SergioBenitez/cookie-rs — Copyright 2017 Sergio Benitez; Copyright 2014 Alex Chricton; Copyright (c) 2017 Sergio Benitez; Copyright (c) 2014 Alex Crichton
+- **cookie** 0.18.3 — https://github.com/SergioBenitez/cookie-rs — Copyright 2017 Sergio Benitez; Copyright 2014 Alex Chricton; Copyright (c) 2017 Sergio Benitez; Copyright (c) 2014 Alex Crichton
 - **core-foundation** 0.9.4, 0.10.1 — https://github.com/servo/core-foundation-rs — Copyright (c) 2012-2013 Mozilla Foundation
 - **core-foundation-sys** 0.8.7 — https://github.com/servo/core-foundation-rs — Copyright (c) 2012-2013 Mozilla Foundation
 - **core-graphics** 0.25.0 — https://github.com/servo/core-foundation-rs — Copyright (c) 2012-2013 Mozilla Foundation

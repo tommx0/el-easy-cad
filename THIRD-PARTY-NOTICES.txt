@@ -13,7 +13,7 @@ Contents: 1. npm packages (user interface and companion server)
           3. Rust crates (desktop app)
 
 ================================================================================
-1. npm packages (169 packages)
+1. npm packages (170 packages)
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -302,7 +302,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 --------------------------------------------------------------------------------
-@fastify/send 4.1.1
+@fastify/send 4.2.1
 License: MIT
 Source: https://github.com/fastify/send
 --------------------------------------------------------------------------------
@@ -332,7 +332,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 --------------------------------------------------------------------------------
-@fastify/static 10.1.3
+@fastify/static 10.1.12
 License: MIT
 Source: https://github.com/fastify/fastify-static
 --------------------------------------------------------------------------------
@@ -358,6 +358,67 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+--------------------------------------------------------------------------------
+@isaacs/nonrecursive-glob-match 1.1.0
+License: BlueOak-1.0.0
+--------------------------------------------------------------------------------
+
+# Blue Oak Model License
+
+Version 1.0.0
+
+## Purpose
+
+This license gives everyone as much permission to work with
+this software as possible, while protecting contributors
+from liability.
+
+## Acceptance
+
+In order to receive this license, you must agree to its
+rules.  The rules of this license are both obligations
+under that agreement and conditions to your license.
+You must not do anything with this software that triggers
+a rule that you cannot or will not follow.
+
+## Copyright
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe that contributor's
+copyright in it.
+
+## Notices
+
+You must ensure that everyone who gets a copy of
+any part of this software from you, with or without
+changes, also gets the text of this license or a link to
+<https://blueoakcouncil.org/license/1.0.0>.
+
+## Excuse
+
+If anyone notifies you in writing that you have not
+complied with [Notices](#notices), you can keep your
+license by taking all practical steps to comply within 30
+days after the notice.  If you do not do so, your license
+ends immediately.
+
+## Patent
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe any patent claims
+they can license or become able to license.
+
+## Reliability
+
+No contributor can revoke this license.
+
+## No Liability
+
+***As far as the law allows, this software comes as is,
+without any warranty or condition, and no contributor
+will be liable to anyone for any damages related to this
+software or this license, under any kind of legal claim.***
 
 --------------------------------------------------------------------------------
 @lukeed/ms 2.0.2
@@ -1141,7 +1202,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 --------------------------------------------------------------------------------
-brace-expansion 1.1.18
+brace-expansion 1.1.22
 License: MIT
 Source: https://github.com/juliangruber/brace-expansion
 --------------------------------------------------------------------------------
@@ -1169,7 +1230,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 --------------------------------------------------------------------------------
-brace-expansion 2.1.4
+brace-expansion 2.1.8
 License: MIT
 Source: https://github.com/juliangruber/brace-expansion
 --------------------------------------------------------------------------------
@@ -1197,7 +1258,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 --------------------------------------------------------------------------------
-brace-expansion 5.0.9
+brace-expansion 5.0.13
 License: MIT
 Source: https://github.com/juliangruber/brace-expansion
 --------------------------------------------------------------------------------
@@ -1335,7 +1396,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
-content-disposition 2.0.1
+content-disposition 3.1.0
 License: MIT
 Source: https://github.com/jshttp/content-disposition
 --------------------------------------------------------------------------------
@@ -2065,7 +2126,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
-fast-uri 3.1.6
+fast-uri 3.1.9
 License: BSD-3-Clause
 Source: https://github.com/fastify/fast-uri
 --------------------------------------------------------------------------------
@@ -2102,7 +2163,7 @@ The complete list of contributors can be found at:
 - https://github.com/garycourt/uri-js/graphs/contributors
 
 --------------------------------------------------------------------------------
-fast-uri 4.1.3
+fast-uri 4.2.3
 License: BSD-3-Clause
 Source: https://github.com/fastify/fast-uri
 --------------------------------------------------------------------------------
@@ -2139,7 +2200,7 @@ The complete list of contributors can be found at:
 - https://github.com/garycourt/uri-js/graphs/contributors
 
 --------------------------------------------------------------------------------
-fastify 5.12.1
+fastify 5.12.8
 License: MIT
 Source: https://github.com/fastify/fastify
 --------------------------------------------------------------------------------
@@ -2243,7 +2304,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 --------------------------------------------------------------------------------
-find-my-way 9.9.0
+find-my-way 9.10.2
 License: MIT
 Source: https://github.com/delvedor/find-my-way
 --------------------------------------------------------------------------------
@@ -2371,7 +2432,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 --------------------------------------------------------------------------------
-glob 13.0.6
+glob 14.0.6
 License: BlueOak-1.0.0
 Source: https://github.com/isaacs/node-glob
 --------------------------------------------------------------------------------
@@ -4274,9 +4335,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 --------------------------------------------------------------------------------
-minimatch 10.2.6
+minimatch 11.0.10
 License: BlueOak-1.0.0
-Source: https://github.com/isaacs/minimatch
+Source: ssh://git@github.com/isaacs/minimatch
 --------------------------------------------------------------------------------
 
 # Blue Oak Model License
@@ -4657,7 +4718,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 --------------------------------------------------------------------------------
-path-scurry 2.0.2
+path-scurry 3.0.0
 License: BlueOak-1.0.0
 Source: https://github.com/isaacs/path-scurry
 --------------------------------------------------------------------------------
@@ -6333,7 +6394,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
-uuid 8.3.2
+uuid 11.1.1
 License: MIT
 Source: https://github.com/uuidjs/uuid
 --------------------------------------------------------------------------------
@@ -6806,7 +6867,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
-zod 4.5.4
+zod 4.6.7
 License: MIT
 Source: https://github.com/colinhacks/zod
 --------------------------------------------------------------------------------
@@ -9913,7 +9974,7 @@ concurrent-queue 2.5.0 - https://github.com/smol-rs/concurrent-queue
     Urheber laut Cargo.toml: Stjepan Glavina, Taiki Endo, John Nunley
 const-oid 0.9.6 - https://github.com/RustCrypto/formats/tree/master/const-oid
     Copyright (c) 2020-2022 The RustCrypto Project Developers
-cookie 0.18.2 - https://github.com/SergioBenitez/cookie-rs
+cookie 0.18.3 - https://github.com/SergioBenitez/cookie-rs
     Copyright 2017 Sergio Benitez
     Copyright 2014 Alex Chricton
     Copyright (c) 2017 Sergio Benitez

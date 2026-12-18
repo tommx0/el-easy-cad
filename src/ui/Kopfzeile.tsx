@@ -1,4 +1,4 @@
-import { IconEbenen, IconLizenzsiegel, IconProjekte, LogoMarke } from './components/Icons'
+import { IconEbenen, IconHerz, IconLizenzsiegel, IconProjekte, LogoMarke } from './components/Icons'
 import { t as tAktuell } from '../sprache'
 import { useT } from './sprache-anbindung'
 import { anzeige } from './befehle/kuerzel'
@@ -91,6 +91,16 @@ export function Kopfzeile() {
             )}
           </span>
         </div>
+
+        <button
+          type="button"
+          className="unterstuetzen-chip"
+          title={t('community.unterstuetzen.chipTitel')}
+          onClick={() => useUiStore.getState().setUnterstuetzenDialogOffen(true)}
+        >
+          <IconHerz />
+          {t('community.unterstuetzen.chip')}
+        </button>
 
         <div className="kopfzeile-dokument">
           <span className={`kopfzeile-dateiname${pfadEnde ? '' : ' kopfzeile-dateiname-leer'}`}>

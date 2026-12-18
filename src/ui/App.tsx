@@ -18,6 +18,7 @@ import { EinstellungenDialog } from './dialogs/EinstellungenDialog'
 import { UeberDialog } from './dialogs/UeberDialog'
 import { LizenzenDialog } from './dialogs/LizenzenDialog'
 import { MeineLizenzDialog } from './dialogs/MeineLizenzDialog'
+import { UnterstuetzenDialog } from './dialogs/UnterstuetzenDialog'
 import { FehlerprotokollDialog } from './dialogs/FehlerprotokollDialog'
 import { ZusatzmoduleDialog } from './dialogs/ZusatzmoduleDialog'
 import { ZusatzmodulHinzufuegenDialog } from './dialogs/ZusatzmodulHinzufuegenDialog'
@@ -215,6 +216,7 @@ function AppInhalt() {
       <UeberDialog />
       <LizenzenDialog />
       <MeineLizenzDialog />
+      <UnterstuetzenDialog />
       <ZusatzmoduleDialog />
       <ZusatzmodulHinzufuegenDialog />
       <ZusatzmodulFormularDialog />

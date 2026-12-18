@@ -177,6 +177,7 @@ export const befehle: Texte['befehle'] = {
     einfuehrung: 'Getting started…',
     hinweise: 'Help tips…',
     ueber: 'About el.esy.CAD',
+    unterstuetzen: 'Support the project…',
     'meine-lizenz': 'My licence…',
     'update-suche': 'Check for updates…',
     lizenzen: 'Third-party library licences…',

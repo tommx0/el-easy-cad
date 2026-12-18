@@ -175,6 +175,7 @@ export const befehle = {
     einfuehrung: 'Erste Schritte…',
     hinweise: 'Hilfe-Hinweise…',
     ueber: 'Über el.esy.CAD',
+    unterstuetzen: 'Projekt unterstützen…',
     'meine-lizenz': 'Meine Lizenz…',
     'update-suche': 'Nach Updates suchen…',
     lizenzen: 'Lizenzen der Fremdbibliotheken…',

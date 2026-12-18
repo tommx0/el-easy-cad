@@ -19,7 +19,8 @@ Unternehmens. Alles Übrige in diesem Handbuch gilt unverändert.
 ![Die Oberfläche: Kopfzeile, Symbolleiste, Werkzeuge, Zeichenfläche, Eigenschaften, Blatt-Tabs, Statuszeile](oberflaeche.png)
 
 1. **Kopfzeile** mit Programmnamen, Version und dem Namen des geöffneten Dokuments. Rechts
-   sehen Sie, ob alles gespeichert ist.
+   sehen Sie, ob alles gespeichert ist. Das Herz „Unterstützen“ erklärt, wie Sie das
+   [Projekt unterstützen](#unterstuetzen) können.
 2. **Menüleiste** – Datei, Bearbeiten, Zeichnen, Einlagen, Blatt, Ansicht, Katalog, Extras, Hilfe.
    Jedes Menü öffnet eine Fläche mit Kacheln, nach Themen in Spalten geordnet; rechts daneben
    finden Sie jeden Befehl über das Feld [Befehl suchen](#befehlssuche).

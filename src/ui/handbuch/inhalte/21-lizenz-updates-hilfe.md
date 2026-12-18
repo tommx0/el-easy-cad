@@ -61,6 +61,22 @@ Spielen Sie Aktualisierungen bitte zeitnah ein, sobald Sie von einer neuen Fassu
 beheben Fehler und schließen Sicherheitslücken.
 :::
 
+:::nur-desktop
+## Projekt unterstützen {#unterstuetzen}
+
+el.esy.CAD Community entsteht in der Freizeit und ist kostenlos. Wenn Sie etwas zurückgeben
+möchten, öffnen Sie {{befehl:hilfe.unterstuetzen}} oder klicken oben in der Kopfzeile auf das Herz
+„Unterstützen“. Der Dialog erklärt, warum Open-Source-Projekte auf Unterstützung angewiesen sind.
+„Auf GitHub unterstützen“ öffnet die Unterstützerseite (GitHub Sponsors) in Ihrem Browser; dort
+wählen Sie einen Betrag, einmalig oder monatlich. Dafür brauchen Sie ein GitHub-Konto. Das Programm
+selbst überträgt dabei nichts.
+
+Die Unterstützung ist freiwillig und schaltet nichts frei: Alle Funktionen stehen Ihnen auch ohne
+sie zur Verfügung. Sie erlaubt keine gewerbliche Nutzung und begründet keinen Anspruch auf Support
+oder Updates. Ohne Geld helfen Sie mit einem Stern auf GitHub, einer Fehlermeldung oder einer
+Empfehlung.
+:::
+
 ## Datenschutz {#datenschutz}
 
 Das Programm überträgt keine Daten: Ihre Projekte und Einstellungen bleiben auf Ihrem Rechner, es

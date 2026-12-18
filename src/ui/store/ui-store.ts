@@ -396,6 +396,7 @@ interface UiState {
   einstellungenOffen: boolean
   einstellungenTab: string
   ueberDialogOffen: boolean
+  unterstuetzenDialogOffen: boolean
   lizenzenDialogOffen: boolean
   datenschutzDialogOffen: boolean
   einfuehrungDialog: { clipId: string } | null
@@ -569,6 +570,7 @@ interface UiState {
   setEinstellungenOffen: (v: boolean, tab?: string) => void
   setEinstellungenTab: (tab: string) => void
   setUeberDialogOffen: (v: boolean) => void
+  setUnterstuetzenDialogOffen: (v: boolean) => void
   setLizenzenDialogOffen: (v: boolean) => void
   setDatenschutzDialogOffen: (v: boolean) => void
   setEinfuehrungDialog: (v: { clipId: string } | null) => void
@@ -684,6 +686,7 @@ export const useUiStore = create<UiState>((set) => ({
   einstellungenOffen: false,
   einstellungenTab: 'allgemein',
   ueberDialogOffen: false,
+  unterstuetzenDialogOffen: false,
   datenschutzBestaetigungOffen: false,
   eulaBestaetigungOffen: false,
   lizenzenDialogOffen: false,
@@ -876,6 +879,7 @@ export const useUiStore = create<UiState>((set) => ({
     set(tab ? { einstellungenOffen: v, einstellungenTab: tab } : { einstellungenOffen: v }),
   setEinstellungenTab: (tab) => set({ einstellungenTab: tab }),
   setUeberDialogOffen: (v) => set({ ueberDialogOffen: v }),
+  setUnterstuetzenDialogOffen: (v) => set({ unterstuetzenDialogOffen: v }),
   setLizenzenDialogOffen: (v) => set({ lizenzenDialogOffen: v }),
   setDatenschutzDialogOffen: (v) => set({ datenschutzDialogOffen: v }),
   setEinfuehrungDialog: (v) => set({ einfuehrungDialog: v }),
@@ -960,6 +964,7 @@ export function istModalerDialogOffen(s: UiState = useUiStore.getState()): boole
     s.etagenDialogOffen ||
     s.einstellungenOffen ||
     s.ueberDialogOffen ||
+    s.unterstuetzenDialogOffen ||
     s.lizenzenDialogOffen ||
     s.datenschutzDialogOffen ||
     s.einfuehrungDialog !== null ||

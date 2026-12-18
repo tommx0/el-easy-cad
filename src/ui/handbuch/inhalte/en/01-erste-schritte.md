@@ -21,7 +21,8 @@ In the cloud edition you sign in, and your projects are stored on your company's
 ![The interface: header, toolbar, tools, print area, properties, sheet tabs, status bar](oberflaeche.png)
 
 1. **Header** with the program name, the version and the name of the open document. On the right you
-   can see whether everything is saved.
+   can see whether everything is saved. The heart “Support” explains how you can
+   [support the project](#unterstuetzen).
 2. **Menu bar** – File, Edit, Draw, Inserts, Sheet, View, Catalogue, Extras, Help.
    Each menu opens a panel of tiles, arranged by topic in columns; to the right of it, the
    [Search commands](#befehlssuche) field finds any command.

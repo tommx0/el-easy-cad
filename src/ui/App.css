@@ -264,6 +264,148 @@
   color: currentColor;
 }
 
+.unterstuetzen-chip {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 5px;
+  padding: 1px 10px 1px 7px;
+  border: 1px solid var(--sponsor-rand);
+  border-radius: var(--radius-pille);
+  background: var(--sponsor-flaeche);
+  color: var(--sponsor);
+  font: inherit;
+  font-size: var(--schrift-xs);
+  font-weight: 650;
+  line-height: 17px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background var(--uebergang),
+    border-color var(--uebergang),
+    color var(--uebergang);
+}
+
+.unterstuetzen-chip .icon {
+  width: 13px;
+  height: 13px;
+  transition: fill var(--uebergang);
+}
+
+.dialog .unterstuetzen-chip {
+  margin: 8px 0;
+  padding: 3px 12px 3px 9px;
+  font-size: var(--schrift-s);
+}
+
+.unterstuetzen-chip:hover {
+  border-color: var(--sponsor);
+}
+
+.unterstuetzen-chip:hover .icon {
+  fill: currentColor;
+}
+
+.dialog.dialog-unterstuetzen {
+  width: 680px;
+}
+
+.unterstuetzen-kopf {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.dialog .unterstuetzen-kopf h2 {
+  margin: 0 0 2px;
+  font-size: var(--schrift-xl);
+}
+
+.unterstuetzen-kopf p {
+  margin: 0;
+}
+
+.unterstuetzen-herz {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--sponsor-flaeche);
+  color: var(--sponsor);
+}
+
+.unterstuetzen-herz .icon {
+  width: 26px;
+  height: 26px;
+  fill: currentColor;
+}
+
+.unterstuetzen-gruende {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.unterstuetzen-gruende li {
+  display: flex;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.unterstuetzen-gruende b,
+.unterstuetzen-gruende li div > span {
+  display: block;
+}
+
+.unterstuetzen-gruende li div > span {
+  color: var(--text-gedaempft);
+}
+
+.unterstuetzen-grund-icon {
+  flex: 0 0 auto;
+  padding-top: 1px;
+  color: var(--sponsor);
+}
+
+.unterstuetzen-wissen {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border: 1px solid var(--rand);
+  border-radius: var(--radius-m);
+  background: var(--flaeche-gedaempft);
+  font-size: 13px;
+}
+
+.unterstuetzen-wissen p {
+  margin: 4px 0 0;
+}
+
+.dialog-aktionen .unterstuetzen-knopf {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border-color: var(--sponsor);
+  background: var(--sponsor);
+  color: var(--akzent-kontrast);
+  font-weight: 650;
+  box-shadow: var(--schatten-1);
+}
+
+.dialog-aktionen .unterstuetzen-knopf:hover:not(:disabled) {
+  border-color: var(--sponsor-dunkel);
+  background: var(--sponsor-dunkel);
+}
+
+.unterstuetzen-knopf .icon {
+  fill: currentColor;
+}
+
 .kopfzeile-dokument {
   margin-left: auto;
   display: flex;

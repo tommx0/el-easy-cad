@@ -2,6 +2,7 @@ import { useT } from '../sprache-anbindung'
 import { useUiStore } from '../store/ui-store'
 import { COMMUNITY_VERSION, PROJEKT_URL } from '../community'
 import { Verweis } from '../Verweis'
+import { IconHerz } from '../components/Icons'
 import { LizenztextKnopf } from './LizenztextDialog'
 
 export function UeberDialog() {
@@ -11,6 +12,11 @@ export function UeberDialog() {
   const oeffneLizenzen = () => {
     useUiStore.getState().setUeberDialogOffen(false)
     useUiStore.getState().setLizenzenDialogOffen(true)
+  }
+
+  const oeffneUnterstuetzen = () => {
+    useUiStore.getState().setUeberDialogOffen(false)
+    useUiStore.getState().setUnterstuetzenDialogOffen(true)
   }
 
   if (!offen) return null
@@ -26,6 +32,10 @@ export function UeberDialog() {
         </p>
         <p className="dialog-hinweis">{t('community.ueber.lizenz')}</p>
         <p className="dialog-hinweis">{t('community.ueber.keineDaten')}</p>
+        <button type="button" className="unterstuetzen-chip" onClick={oeffneUnterstuetzen}>
+          <IconHerz />
+          {t('befehle.hilfe.unterstuetzen')}
+        </button>
         <p className="dialog-copyright">
           © 2026 Thomas Marx · <Verweis url={PROJEKT_URL}>github.com/tommx0/el-easy-cad</Verweis>
         </p>

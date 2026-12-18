@@ -90,6 +90,47 @@ export const community = {
     einstellungNie: 'nie suchen',
     einstellungJetzt: 'Jetzt suchen…',
   },
+  unterstuetzen: {
+    chip: 'Unterstützen',
+    chipTitel: 'Warum und wie Sie dieses Projekt unterstützen können',
+    titel: 'el.esy.CAD unterstützen',
+    untertitel: 'Kostenlos für Sie – möglich durch viele Stunden Freizeit.',
+    einleitung:
+      'Ich entwickle el.esy.CAD Community neben meinem Beruf und stelle es kostenlos bereit: ohne ' +
+      'Werbung, ohne Abo und ohne Ihre Daten zu sammeln. Wenn Ihnen das Programm Zeit spart oder ' +
+      'einfach Freude macht, können Sie mit einem Betrag Ihrer Wahl etwas zurückgeben. Er hilft ' +
+      'mir, die Kosten zu tragen und weiter daran zu arbeiten. Danke! – Thomas',
+    warumTitel: 'Warum Open-Source-Projekte unterstützen?',
+    aufwandTitel: 'Kostenlos heißt nicht ohne Aufwand',
+    aufwand:
+      'Hinter freier Software stehen oft einzelne Menschen, die abends und am Wochenende ' +
+      'programmieren, testen, Anleitungen schreiben und Fragen beantworten – meist unbezahlt.',
+    fundamentTitel: 'Fast jede Software baut darauf auf',
+    fundament:
+      'Auch dieses Programm gäbe es ohne viele freie Bibliotheken nicht. Wer Open Source ' +
+      'unterstützt, stärkt das gemeinsame Fundament, das alle nutzen.',
+    pflegeTitel: 'Pflege braucht einen langen Atem',
+    pflege:
+      'Viele Projekte schlafen ein, weil Zeit und Geld fehlen. Schon kleine Beiträge vieler ' +
+      'Menschen helfen, dass Fehler behoben und Sicherheitslücken geschlossen werden.',
+    offenTitel: 'Offener Quellcode nützt allen',
+    offen:
+      'Jeder kann nachsehen, wie ein Programm arbeitet, daraus lernen und prüfen, was mit seinen ' +
+      'Daten geschieht. Auch der Quellcode dieser Fassung liegt offen auf GitHub.',
+    wissenTitel: 'Gut zu wissen',
+    wissen:
+      'Die Unterstützung ist freiwillig, einmalig oder monatlich. Sie schaltet nichts frei: Alle ' +
+      'Funktionen haben Sie auch ohne. Sie erlaubt keine gewerbliche Nutzung und begründet keinen ' +
+      'Anspruch auf Support oder Updates.',
+    ohneGeldTitel: 'Auch ohne Geld eine Hilfe',
+    ohneGeld: 'Erzählen Sie anderen davon, oder helfen Sie auf GitHub mit:',
+    stern: 'Stern vergeben',
+    melden: 'Fehler melden oder Idee vorschlagen',
+    knopf: 'Auf GitHub unterstützen',
+    browser:
+      '„Auf GitHub unterstützen“ öffnet github.com/sponsors/tommx0 in Ihrem Browser. Sie brauchen ' +
+      'dafür ein GitHub-Konto; das Programm selbst überträgt nichts.',
+  },
   ueber: {
     fassung: 'Community-Fassung',
     lizenz:

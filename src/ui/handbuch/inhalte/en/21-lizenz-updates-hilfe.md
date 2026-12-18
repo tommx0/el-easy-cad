@@ -59,6 +59,20 @@ Please install updates promptly once you hear about a new version. They fix erro
 security gaps.
 :::
 
+:::nur-desktop
+## Supporting the project {#unterstuetzen}
+
+el.esy.CAD Community is made in spare time and is free of charge. If you would like to give
+something back, open {{befehl:hilfe.unterstuetzen}} or click the heart “Support” in the header at
+the top. The dialog explains why open source projects depend on support. “Sponsor on GitHub” opens
+the sponsor page (GitHub Sponsors) in your browser, where you choose an amount, one-time or
+monthly. You need a GitHub account for this. The program itself does not transmit anything.
+
+Support is voluntary and does not unlock anything: all features are available to you without it.
+It does not permit commercial use and does not entitle you to support or updates. Without money,
+you can help with a star on GitHub, a bug report or a recommendation.
+:::
+
 ## Privacy {#datenschutz}
 
 The program does not transmit any data: your projects and settings stay on your computer, and

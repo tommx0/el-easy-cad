@@ -89,6 +89,47 @@ export const community: Texte['community'] = {
     einstellungNie: 'never check',
     einstellungJetzt: 'Check now…',
   },
+  unterstuetzen: {
+    chip: 'Support',
+    chipTitel: 'Why and how you can support this project',
+    titel: 'Support el.esy.CAD',
+    untertitel: 'Free for you – made possible by many hours of spare time.',
+    einleitung:
+      'I develop el.esy.CAD Community alongside my job and provide it free of charge: no ads, no ' +
+      'subscription and no collecting of your data. If the program saves you time or you simply ' +
+      'enjoy using it, you can give something back with an amount of your choice. It helps me to ' +
+      'cover the costs and keep working on it. Thank you! – Thomas',
+    warumTitel: 'Why support open source projects?',
+    aufwandTitel: 'Free of charge does not mean effortless',
+    aufwand:
+      'Behind free software there are often individuals who write code, test, document and answer ' +
+      'questions in the evenings and at weekends – mostly unpaid.',
+    fundamentTitel: 'Almost all software builds on it',
+    fundament:
+      'This program, too, would not exist without many free libraries. Supporting open source ' +
+      'strengthens the common foundation that everyone uses.',
+    pflegeTitel: 'Maintenance takes staying power',
+    pflege:
+      'Many projects go dormant because time and money run out. Even small contributions from ' +
+      'many people help to get bugs fixed and security gaps closed.',
+    offenTitel: 'Open source code benefits everyone',
+    offen:
+      'Anyone can see how a program works, learn from it and check what happens to their data. ' +
+      'The source code of this edition is openly available on GitHub, too.',
+    wissenTitel: 'Good to know',
+    wissen:
+      'Support is voluntary, one-time or monthly. It does not unlock anything: you have all ' +
+      'features without it. It does not permit commercial use and does not entitle you to support ' +
+      'or updates.',
+    ohneGeldTitel: 'You can help without money, too',
+    ohneGeld: 'Tell others about it, or lend a hand on GitHub:',
+    stern: 'Give it a star',
+    melden: 'Report a bug or suggest an idea',
+    knopf: 'Sponsor on GitHub',
+    browser:
+      '“Sponsor on GitHub” opens github.com/sponsors/tommx0 in your browser. You need a GitHub ' +
+      'account for this; the program itself does not transmit anything.',
+  },
   ueber: {
     fassung: 'Community edition',
     lizenz: 'Source code under PolyForm Noncommercial 1.0.0: free for any non-commercial use.',

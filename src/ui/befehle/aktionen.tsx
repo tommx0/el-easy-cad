@@ -615,6 +615,7 @@ export function useBefehlsAktionen(): { aktionen: Aktionskarte; versteckteEingab
     },
     'hilfe.hinweise': { ausfuehren: () => ui().setHilfeHinweiseDialogOffen(true) },
     'hilfe.ueber': { ausfuehren: () => ui().setUeberDialogOffen(true) },
+    'hilfe.unterstuetzen': { ausfuehren: () => ui().setUnterstuetzenDialogOffen(true) },
     'hilfe.meine-lizenz': { ausfuehren: () => ui().setMeineLizenzDialogOffen(true) },
     'hilfe.update-suche': {
       ausfuehren: () => ui().setUpdateDialog({ art: 'frage', anlass: 'menue' }),

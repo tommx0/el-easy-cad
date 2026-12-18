@@ -3,6 +3,8 @@ import type { Uebersetzer } from '../sprache'
 
 export const PROJEKT_URL = 'https://github.com/tommx0/el-easy-cad'
 
+export const GITHUB_SPONSORS_URL = 'https://github.com/sponsors/tommx0'
+
 export const COMMUNITY_AUSGABE = 1
 
 export const COMMUNITY_VERSION = `${__APP_VERSION__}-community.${COMMUNITY_AUSGABE}`

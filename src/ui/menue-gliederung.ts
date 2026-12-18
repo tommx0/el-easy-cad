@@ -366,6 +366,7 @@ export const HAUPTMENUE: readonly Hauptmenue[] = [
         art: 'kacheln',
         befehle: [
           b('hilfe.ueber'),
+          b('hilfe.unterstuetzen'),
           b('hilfe.meine-lizenz'),
           b('hilfe.update-suche'),
           b('hilfe.fehlerprotokoll'),

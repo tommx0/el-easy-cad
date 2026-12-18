@@ -909,6 +909,12 @@ export const IconFehlerprotokoll = () => (
   </Icon>
 )
 
+export const IconHerz = () => (
+  <Icon>
+    <path d="M12 20.2 4.9 13.1a4.7 4.7 0 0 1 0-6.7 4.7 4.7 0 0 1 6.7 0l.4.4.4-.4a4.7 4.7 0 0 1 6.7 6.7z" />
+  </Icon>
+)
+
 export const IconLizenzsiegel = () => (
   <Icon>
     <circle cx="12" cy="9" r="5.5" />
